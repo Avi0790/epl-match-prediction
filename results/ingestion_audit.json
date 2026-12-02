@@ -1,0 +1,253 @@
+{
+  "generated_at_utc": "2026-12-02T19:34:46.355157Z",
+  "seasons": [
+    {
+      "season_start": 2014,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 380,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "pinnacle": 380
+      },
+      "unflagged_market_average_closing": 0,
+      "complete_380_results": true
+    },
+    {
+      "season_start": 2015,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 380,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "pinnacle": 380
+      },
+      "unflagged_market_average_closing": 0,
+      "complete_380_results": true
+    },
+    {
+      "season_start": 2016,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 380,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "pinnacle": 380
+      },
+      "unflagged_market_average_closing": 0,
+      "complete_380_results": true
+    },
+    {
+      "season_start": 2017,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 380,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "pinnacle": 380
+      },
+      "unflagged_market_average_closing": 0,
+      "complete_380_results": true
+    },
+    {
+      "season_start": 2018,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 380,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "pinnacle": 380
+      },
+      "unflagged_market_average_closing": 0,
+      "complete_380_results": true
+    },
+    {
+      "season_start": 2019,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 0,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "bet365": 380,
+        "betvictor": 380,
+        "bwin": 380,
+        "interwetten": 380,
+        "market_average": 380,
+        "market_maximum": 380,
+        "pinnacle": 380,
+        "william_hill": 380
+      },
+      "unflagged_market_average_closing": 380,
+      "complete_380_results": true
+    },
+    {
+      "season_start": 2020,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 0,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "bet365": 380,
+        "betvictor": 380,
+        "bwin": 380,
+        "interwetten": 380,
+        "market_average": 380,
+        "market_maximum": 380,
+        "pinnacle": 380,
+        "william_hill": 380
+      },
+      "unflagged_market_average_closing": 380,
+      "complete_380_results": true
+    },
+    {
+      "season_start": 2021,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 0,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "bet365": 380,
+        "betvictor": 380,
+        "bwin": 380,
+        "interwetten": 377,
+        "market_average": 380,
+        "market_maximum": 380,
+        "pinnacle": 380,
+        "william_hill": 380
+      },
+      "unflagged_market_average_closing": 380,
+      "complete_380_results": true
+    },
+    {
+      "season_start": 2022,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 0,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "bet365": 380,
+        "betvictor": 380,
+        "bwin": 380,
+        "interwetten": 380,
+        "market_average": 380,
+        "market_maximum": 380,
+        "pinnacle": 380,
+        "william_hill": 380
+      },
+      "unflagged_market_average_closing": 380,
+      "complete_380_results": true
+    },
+    {
+      "season_start": 2023,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 0,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "bet365": 380,
+        "betvictor": 380,
+        "bwin": 368,
+        "interwetten": 198,
+        "market_average": 380,
+        "market_maximum": 380,
+        "pinnacle": 380,
+        "william_hill": 380
+      },
+      "unflagged_market_average_closing": 380,
+      "complete_380_results": true
+    },
+    {
+      "season_start": 2024,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 0,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "1xbet": 380,
+        "bet365": 380,
+        "betfair": 380,
+        "betfair_exchange": 380,
+        "bwin": 239,
+        "market_average": 380,
+        "market_maximum": 380,
+        "pinnacle": 380,
+        "william_hill": 289
+      },
+      "unflagged_market_average_closing": 380,
+      "complete_380_results": true
+    },
+    {
+      "season_start": 2025,
+      "fixtures": 380,
+      "completed": 380,
+      "missing_kickoff_time": 0,
+      "missing_referee": 0,
+      "closing_1x2_by_bookmaker": {
+        "bet365": 380,
+        "betfair_exchange": 358,
+        "betfred": 372,
+        "betmgm": 380,
+        "betvictor": 372,
+        "bwin": 380,
+        "coral": 260,
+        "ladbrokes": 281,
+        "market_average": 380,
+        "market_maximum": 380,
+        "pinnacle": 210
+      },
+      "unflagged_market_average_closing": 380,
+      "complete_380_results": true
+    }
+  ],
+  "table_row_counts": {
+    "advanced_team_stats": 0,
+    "availability_snapshots": 0,
+    "competition_coverage": 0,
+    "data_issues": 2,
+    "elo_ratings": 0,
+    "fixture_aliases": 4560,
+    "fixture_context_snapshots": 0,
+    "fixture_versions": 4560,
+    "fixtures": 4560,
+    "lineup_players": 0,
+    "lineup_snapshots": 0,
+    "match_results": 4560,
+    "odds_snapshots": 88779,
+    "player_match_stats": 0,
+    "player_valuations": 0,
+    "players": 0,
+    "raw_artifacts": 12,
+    "schema_metadata": 1,
+    "team_aliases": 35,
+    "team_context_snapshots": 0,
+    "team_match_stats": 9120,
+    "teams": 35,
+    "unavailable_players": 0
+  },
+  "data_issues": [
+    {
+      "issue_id": "dcde2eaea288fc12f2c771b52256cc4c",
+      "artifact_id": "1f35b843d256cfc69819d4ddebec46c0",
+      "match_id": "epl:2021:newcastle:man-city",
+      "code": "invalid_decimal_odds",
+      "detail_json": "{\"action\": \"entire invalid odds quote excluded\", \"columns\": [\"B365C>2.5\", \"B365C<2.5\"], \"values\": [0.0, 0.0]}"
+    },
+    {
+      "issue_id": "ae1ba5d311a7fba3fdc06194b333d7b8",
+      "artifact_id": "1f35b843d256cfc69819d4ddebec46c0",
+      "match_id": "epl:2021:newcastle:west-ham",
+      "code": "shots_on_target_exceed_shots",
+      "detail_json": "{\"action\": \"both shot fields set to NULL; all other fields retained\", \"csv_line\": 10, \"shots\": 8, \"shots_on_target\": 9, \"team_id\": \"football_data:west-ham\"}"
+    }
+  ],
+  "foreign_key_errors": [],
+  "integrity_check": "ok",
+  "warnings": [
+    "Latest views are for audit/labels, not historical feature joins.",
+    "No features or model evaluations have been run.",
+    "Historical downloads do not prove historical publication times.",
+    "EPL-only fixture data cannot measure full cup/European fixture congestion.",
+    "No xG, player, injury or Elo coverage is inferred from missing rows.",
+    "Pinnacle quotes on/after 2025-07-23 are flagged and must be excluded by default."
+  ]
+}

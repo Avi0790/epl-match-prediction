@@ -1,4 +1,4 @@
-"""Local imports for data the user is authorized to use; no restricted-site crawlers."""
+"""Local imports for data you are licensed to use; no restricted-site crawlers."""
 from __future__ import annotations
 
 import csv

@@ -1,0 +1,97 @@
+{
+  "classifier": "elo",
+  "goal_model": "xgb_poisson",
+  "selected_by": "pooled walk-forward log loss; goal model by mean goal NLL",
+  "feature_config": {
+    "history_mode": "retrospective_lagged",
+    "decay": 0.8,
+    "elo_initial": 1500.0,
+    "elo_new_entrant": 1450.0,
+    "elo_home_advantage": 70.0,
+    "elo_k": 20.0,
+    "elo_season_retention": 0.75,
+    "extra_history_lag_hours": 0
+  },
+  "classifier_specs": {
+    "elo": {
+      "kind": "elo"
+    },
+    "team_poisson": {
+      "kind": "team_poisson"
+    },
+    "xgb_shallow": {
+      "kind": "xgb",
+      "max_depth": 2,
+      "n_estimators": 200
+    },
+    "xgb_medium": {
+      "kind": "xgb",
+      "max_depth": 3,
+      "n_estimators": 150
+    }
+  },
+  "validation_seasons": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "final_test_season": 2025,
+  "snapshot_sha256": "ff3c0ac28c0f0c8713e07b7bc2e947c59b5f6dfe570aa26ba3c1bc37242ac8d1",
+  "validation_metrics": {
+    "elo": {
+      "log_loss": 0.9676373750680172,
+      "brier": 0.5725356778166152,
+      "rps": 0.20117786128236198,
+      "accuracy": 0.5451754385964912
+    },
+    "elo+platt": {
+      "log_loss": 0.9738507071681379,
+      "brier": 0.5769617062243904,
+      "rps": 0.20286004019224485,
+      "accuracy": 0.543859649122807
+    },
+    "team_poisson": {
+      "log_loss": 0.9872288432655932,
+      "brier": 0.5873856106667376,
+      "rps": 0.2086918076379472,
+      "accuracy": 0.5271929824561403
+    },
+    "team_poisson+platt": {
+      "log_loss": 0.9989203206968285,
+      "brier": 0.5936682371238404,
+      "rps": 0.21131741717956748,
+      "accuracy": 0.5228070175438596
+    },
+    "xgb_medium": {
+      "log_loss": 0.9873604890543619,
+      "brier": 0.5850326080720637,
+      "rps": 0.20531064608258132,
+      "accuracy": 0.5285087719298246
+    },
+    "xgb_medium+platt": {
+      "log_loss": 0.9885083123488816,
+      "brier": 0.5870105707484299,
+      "rps": 0.20699804780372533,
+      "accuracy": 0.5350877192982456
+    },
+    "xgb_shallow": {
+      "log_loss": 0.9839153216905845,
+      "brier": 0.5827969154685835,
+      "rps": 0.2045968330327681,
+      "accuracy": 0.5337719298245615
+    },
+    "xgb_shallow+platt": {
+      "log_loss": 0.9868490992001677,
+      "brier": 0.5858055561868843,
+      "rps": 0.2065460081747344,
+      "accuracy": 0.5372807017543859
+    }
+  },
+  "goal_validation_nll": {
+    "team_poisson": 3.0079183358110897,
+    "xgb_poisson": 2.9745271191777594
+  }
+}

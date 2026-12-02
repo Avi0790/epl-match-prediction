@@ -2,12 +2,12 @@
 
 ## October 27, 2026 update
 
-The supplied xG database now contains 9,120 Understat team-match observations for
-4,560 matches from 2014/15–2025/26, imported from the user's JSONL export. The raw
+The xG experiment used 9,120 Understat team-match observations for
+4,560 matches from 2014/15–2025/26, imported from a JSONL export built with `fetch_xg.py`. The raw
 import and its original observation metadata are retained. The 60 bundled 2026/27
 matches have result/statistic data but no Understat xG in this snapshot.
 
-`fetch_xg.py` now bundles the user's optional soccerdata acquisition route, with
+`fetch_xg.py` is the optional soccerdata acquisition route, with
 separate optional dependencies, input checks and download-version metadata. It
 uses https://soccerdata.readthedocs.io/en/stable/reference/understat.html . Its
 live download was not rerun for this update. Offline model verification used the

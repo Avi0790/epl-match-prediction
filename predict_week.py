@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Batch EPL forecasts from an explicitly supplied fixture CSV; NEVER verifies schedules."""
+"""Batch EPL forecasts for the fixtures in a CSV file. The schedule itself is not verified."""
 from __future__ import annotations
 
 import argparse

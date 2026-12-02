@@ -7,7 +7,7 @@ Run from inside the epl-predictor folder:
     python understat_to_jsonl.py --csv data/understat_xg.csv --db data/epl.sqlite \
         --output data/understat_xg.jsonl
 
-Design rules (they follow SCHEMA.md in your project):
+Design rules (they follow docs/database_schema.md):
   * Team IDs come from the team_aliases table (source='football_data'), and match IDs
     from the fixtures table, so every row joins to an existing fixture.
   * Any team or match that cannot be matched makes the script STOP and list the

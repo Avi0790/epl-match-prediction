@@ -1,0 +1,137 @@
+{
+  "experiment": "retrospective delayed-archive; midnight Europe/London forecasts; no odds features",
+  "selected_classifier": "elo",
+  "selected_goal_model": "xgb_poisson",
+  "final_test_season": 2025,
+  "train": {
+    "matches": 3420,
+    "first_date": "2015-08-08",
+    "last_date": "2024-05-19",
+    "seasons": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  "calibration": {
+    "matches": 380,
+    "first_date": "2024-08-16",
+    "last_date": "2025-05-25",
+    "seasons": [
+      2024
+    ]
+  },
+  "test": {
+    "matches": 380,
+    "first_date": "2025-08-15",
+    "last_date": "2026-05-24",
+    "seasons": [
+      2025
+    ]
+  },
+  "test_model_metrics": {
+    "elo": {
+      "log_loss": 1.0283522692349372,
+      "brier": 0.6188530766656115,
+      "rps": 0.2092450979893944,
+      "accuracy": 0.48157894736842105
+    },
+    "elo+platt": {
+      "log_loss": 1.028415806537133,
+      "brier": 0.6195360627797097,
+      "rps": 0.21003983072672486,
+      "accuracy": 0.4789473684210526
+    },
+    "team_poisson": {
+      "log_loss": 1.0417937904757049,
+      "brier": 0.6265039330886645,
+      "rps": 0.21353725783642313,
+      "accuracy": 0.4789473684210526
+    },
+    "team_poisson+platt": {
+      "log_loss": 1.042594000576012,
+      "brier": 0.6271144064296365,
+      "rps": 0.2142945380006484,
+      "accuracy": 0.4631578947368421
+    },
+    "xgb_shallow": {
+      "log_loss": 1.0443271013797628,
+      "brier": 0.6286200260056739,
+      "rps": 0.21323806167842022,
+      "accuracy": 0.4710526315789474
+    },
+    "xgb_shallow+platt": {
+      "log_loss": 1.04005840766568,
+      "brier": 0.6277756134114243,
+      "rps": 0.2139234426754898,
+      "accuracy": 0.4710526315789474
+    },
+    "xgb_medium": {
+      "log_loss": 1.0468505899058078,
+      "brier": 0.6299828062410219,
+      "rps": 0.21383367222116767,
+      "accuracy": 0.4789473684210526
+    },
+    "xgb_medium+platt": {
+      "log_loss": 1.0418883492382682,
+      "brier": 0.6289092680628401,
+      "rps": 0.21455174459619494,
+      "accuracy": 0.4710526315789474
+    }
+  },
+  "market_average_closing": {
+    "log_loss": 1.0117668726695337,
+    "brier": 0.6077370146246498,
+    "rps": 0.20449146861486855,
+    "accuracy": 0.49473684210526314
+  },
+  "selected_model_on_benchmark_matches": {
+    "log_loss": 1.0283522692349372,
+    "brier": 0.6188530766656115,
+    "rps": 0.2092450979893944,
+    "accuracy": 0.48157894736842105
+  },
+  "paired_comparison": {
+    "matches": 380,
+    "resampling": "calendar-week paired block bootstrap",
+    "iterations": 2000,
+    "interpretation": "Negative differences favor the model; intervals are descriptive, not a profitability test",
+    "log_loss": {
+      "model_minus_bookmaker": 0.016585396565403487,
+      "ci_95_low": 0.0005081438939247335,
+      "ci_95_high": 0.03373132819548049
+    },
+    "rps": {
+      "model_minus_bookmaker": 0.004753629374525859,
+      "ci_95_low": -0.0006998615822168447,
+      "ci_95_high": 0.010493980803650726
+    }
+  },
+  "score_metrics": {
+    "exact_score_accuracy": 0.11578947368421053,
+    "top_5_score_accuracy": 0.49473684210526314,
+    "scoreline_result_accuracy": 0.3815789473684211,
+    "over_under_2_5_accuracy": 0.531578947368421,
+    "over_under_2_5_log_loss": 0.6872093027139258
+  },
+  "over_under_benchmark": {
+    "matches": 380,
+    "bookmaker_accuracy": 0.5710526315789474,
+    "model_accuracy_same_matches": 0.531578947368421
+  },
+  "beats_closing_on_log_loss": false,
+  "snapshot_sha256": "ff3c0ac28c0f0c8713e07b7bc2e947c59b5f6dfe570aa26ba3c1bc37242ac8d1",
+  "limits": [
+    "Closing odds have later information than midnight forecasts; quote times are not supplied",
+    "Original publication and revision times are unknown; availability uses declared conservative lags",
+    "Rest and congestion include EPL only",
+    "Single final test season; no return-on-investment claim",
+    "H/D/A and scorelines are reconciled by scaling Poisson outcome regions; this does not validate independence"
+  ]
+}

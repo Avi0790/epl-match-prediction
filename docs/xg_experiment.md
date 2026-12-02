@@ -1,6 +1,10 @@
 # Rolling xG experiment and implementation update
 
-Verified on the supplied data snapshot on 2026-10-28 (UTC). This report records
+> **Note:** the Understat xG data and the `reports/xg_*` folders referenced below are not included in this
+> repository. They are rebuilt locally with `fetch_xg.py`, `understat_to_jsonl.py` and `train_xg.py`
+> (see [data_sources.md](data_sources.md)). The numbers below are from the original local run.
+
+Verified on the project data snapshot on 2026-10-28 (UTC). This report records
 reproduction and engineering checks; rerunning an already examined test season
 does not create new independent evidence.
 
@@ -75,7 +79,7 @@ the earlier combined-delay run.
 - Add a documented optional acquisition script, update project instructions, and
   report xG age/coverage in predictions.
 
-The supplied future-prediction artifact was fitted with an explicit cutoff of
+The future-prediction model was fitted with an explicit cutoff of
 2026-10-28T00:00:00Z, using 4,240 eligible post-warmup matches. It is separate from
 the historical evaluation artifacts and must not be used to score earlier matches.
 Its metadata records the dataset fingerprint, dependencies, fitting cutoff and
@@ -91,7 +95,7 @@ The two-fixture batch demonstration also runs. Check outputs are included under
 `reports/updated_test_suite.txt`, `reports/installed_package_check.json`,
 `reports/xg_demo.json` and `reports/demo_predictions.csv`.
 
-The supplied snapshot contains 4,560 historical matches with xG (9,120 team-match
+The xG snapshot contains 4,560 historical matches with xG (9,120 team-match
 observations), plus 60 newer result/statistic records without xG. Results extend
 through October 12, 2026; xG ends May 24, 2026. The demonstration fixtures are
 hypothetical, and the resulting forecasts explicitly flag old xG. The optional

@@ -7,11 +7,17 @@ dist/
 .DS_Store
 __pycache__/
 *.py[cod]
-data/
+
+# Generated locally (rebuild with: bash scripts/reproduce.sh)
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/raw/
 reports/
-models/
-*.sqlite-wal
-*.sqlite-shm
+models/*
+!models/production.joblib
+!models/production.json
+predictions.csv
 
 project_context.txt
 project_listing.txt

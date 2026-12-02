@@ -1,0 +1,24 @@
+{
+  "No-skill baseline": {
+    "accuracy": 0.4263,
+    "log_loss": 1.084
+  },
+  "Elo model (selected)": {
+    "accuracy": 0.4816,
+    "log_loss": 1.0284
+  },
+  "XGBoost": {
+    "accuracy": 0.4711,
+    "log_loss": 1.0443
+  },
+  "Bookmakers' closing odds": {
+    "accuracy": 0.4947,
+    "log_loss": 1.0118
+  },
+  "test_matches": 380,
+  "train_outcome_rates_HDA": [
+    0.449,
+    0.232,
+    0.319
+  ]
+}

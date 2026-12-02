@@ -1,0 +1,185 @@
+[
+  {
+    "validation_season": 2018,
+    "train": {
+      "matches": 760,
+      "first_date": "2015-08-08",
+      "last_date": "2017-05-21",
+      "seasons": [
+        2015,
+        2016
+      ]
+    },
+    "calibration": {
+      "matches": 380,
+      "first_date": "2017-08-11",
+      "last_date": "2018-05-13",
+      "seasons": [
+        2017
+      ]
+    },
+    "validation": {
+      "matches": 380,
+      "first_date": "2018-08-10",
+      "last_date": "2019-05-12",
+      "seasons": [
+        2018
+      ]
+    }
+  },
+  {
+    "validation_season": 2019,
+    "train": {
+      "matches": 1140,
+      "first_date": "2015-08-08",
+      "last_date": "2018-05-13",
+      "seasons": [
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "calibration": {
+      "matches": 380,
+      "first_date": "2018-08-10",
+      "last_date": "2019-05-12",
+      "seasons": [
+        2018
+      ]
+    },
+    "validation": {
+      "matches": 380,
+      "first_date": "2019-08-09",
+      "last_date": "2020-07-26",
+      "seasons": [
+        2019
+      ]
+    }
+  },
+  {
+    "validation_season": 2020,
+    "train": {
+      "matches": 1520,
+      "first_date": "2015-08-08",
+      "last_date": "2019-05-12",
+      "seasons": [
+        2015,
+        2016,
+        2017,
+        2018
+      ]
+    },
+    "calibration": {
+      "matches": 380,
+      "first_date": "2019-08-09",
+      "last_date": "2020-07-26",
+      "seasons": [
+        2019
+      ]
+    },
+    "validation": {
+      "matches": 380,
+      "first_date": "2020-09-12",
+      "last_date": "2021-05-23",
+      "seasons": [
+        2020
+      ]
+    }
+  },
+  {
+    "validation_season": 2021,
+    "train": {
+      "matches": 1900,
+      "first_date": "2015-08-08",
+      "last_date": "2020-07-26",
+      "seasons": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ]
+    },
+    "calibration": {
+      "matches": 380,
+      "first_date": "2020-09-12",
+      "last_date": "2021-05-23",
+      "seasons": [
+        2020
+      ]
+    },
+    "validation": {
+      "matches": 380,
+      "first_date": "2021-08-13",
+      "last_date": "2022-05-22",
+      "seasons": [
+        2021
+      ]
+    }
+  },
+  {
+    "validation_season": 2022,
+    "train": {
+      "matches": 2280,
+      "first_date": "2015-08-08",
+      "last_date": "2021-05-23",
+      "seasons": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ]
+    },
+    "calibration": {
+      "matches": 380,
+      "first_date": "2021-08-13",
+      "last_date": "2022-05-22",
+      "seasons": [
+        2021
+      ]
+    },
+    "validation": {
+      "matches": 380,
+      "first_date": "2022-08-05",
+      "last_date": "2023-05-28",
+      "seasons": [
+        2022
+      ]
+    }
+  },
+  {
+    "validation_season": 2023,
+    "train": {
+      "matches": 2660,
+      "first_date": "2015-08-08",
+      "last_date": "2022-05-22",
+      "seasons": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ]
+    },
+    "calibration": {
+      "matches": 380,
+      "first_date": "2022-08-05",
+      "last_date": "2023-05-28",
+      "seasons": [
+        2022
+      ]
+    },
+    "validation": {
+      "matches": 380,
+      "first_date": "2023-08-11",
+      "last_date": "2024-05-19",
+      "seasons": [
+        2023
+      ]
+    }
+  }
+]

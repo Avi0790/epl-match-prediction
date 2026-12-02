@@ -170,7 +170,7 @@ def main():
             print(json.dumps(result, indent=2, allow_nan=False))
         else:
             f = result["fixture"]
-            print(f"{f['home']} vs {f['away']} | {f['date']} | supplied fixture, schedule not verified")
+            print(f"{f['home']} vs {f['away']} | {f['date']} | fixture from input, schedule not verified")
             print("  ".join(f"{label}: {probability:.1%}" for label, probability in result["outcome_probabilities"].items()))
             print(f"Expected goals: {result['expected_home_goals']:.2f}–{result['expected_away_goals']:.2f}")
             print("Top scores: " + ", ".join(f"{s['home_goals']}–{s['away_goals']} ({s['probability']:.1%})" for s in result["top_5_scorelines"]))

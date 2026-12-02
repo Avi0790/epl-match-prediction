@@ -59,18 +59,18 @@ Goal-model selection used independent goal negative log likelihood:
 
 ## Calibration and explanations
 
-![Holdout calibration](reports/calibration.png)
+![Holdout calibration](img/calibration.png)
 
-Eight fixed-width bins per class; small bins are noisy. Exact bin counts and means are in `reports/calibration.csv`. Native TreeSHAP for the shallow XGBoost candidate uses the separate 2024/25 calibration season. Elo difference is its highest mean absolute contribution; venue shot form and recent shots on target also appear among the leading factors. These are descriptive model explanations, not evidence that adding each feature independently improves forecasts.
+Eight fixed-width bins per class; small bins are noisy. Exact bin counts and means are in `results/calibration.csv`. Native TreeSHAP for the shallow XGBoost candidate uses the separate 2024/25 calibration season. Elo difference is its highest mean absolute contribution; venue shot form and recent shots on target also appear among the leading factors. These are descriptive model explanations, not evidence that adding each feature independently improves forecasts.
 
 ## Audit trail and limits
 
 - 35 tests pass, including future/target-result mutation, same-day ordering, strict availability cutoffs, season partitions and score-matrix consistency.
-- Three historical scores match official club/UEFA reports; see `reports/source_spot_checks.json`. This does not validate every source statistic.
+- Three historical scores match official club/UEFA reports; see `reports/source_spot_checks.json` (generated locally). This does not validate every source statistic.
 - Midnight cutoffs use declared result/statistic delays. Historical publication and revision times remain unknown; this is a reconstructed archive.
 - EPL rest/congestion omits all other competitions. No xG, injuries, player/lineup features or odds features were used.
-- Production refitting includes newer data and is separate from this frozen experiment. The included example is a hypothetical supplied fixture, not a verified scheduled match.
+- Production refitting includes newer data and is separate from this frozen experiment. Example fixtures in `fixtures/` are hypothetical pairings, not a verified schedule.
 
 Research data fingerprint: `ff3c0ac28c0f0c8713e07b7bc2e947c59b5f6dfe570aa26ba3c1bc37242ac8d1`.
 
-All individual predictions, split dates, metrics, calibration bins, feature rows and selected configuration are included under `reports/`. The provider raw files and normalized SQLite data are included under `data/`.
+Test-season predictions, split dates, metrics, calibration bins and the selected configuration are in `results/`. The raw football-data.co.uk season files are in `data/football_data/`; `python scripts/build_database.py` rebuilds the SQLite database from them, and `python train.py` regenerates every report (including the large feature and walk-forward files) under `reports/`.
